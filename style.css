@@ -168,25 +168,30 @@ body {
     color: var(--cinza);
 }
 
-/* GALERIA */
+/* GALERIA INSTITUCIONAL */
 
 .gallery {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 18px;
     margin-top: 25px;
+    width: 100%;
 }
 
 .foto-vazia {
-    min-height: 190px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
     background: var(--fundo-secundario);
-    border: 1px dashed var(--azul-claro);
+    border: 1px solid var(--azul-claro);
     border-radius: 8px;
-    color: var(--cinza);
-    font-weight: bold;
+    transition: 0.3s;
+}
+
+.foto-vazia:hover {
+    transform: translateY(-4px);
+    border-color: var(--branco);
 }
 
 /* CARTÕES */
@@ -360,7 +365,7 @@ footer {
     }
 
     .gallery {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .hero {
@@ -371,6 +376,10 @@ footer {
 @media (max-width: 550px) {
     .gallery {
         grid-template-columns: 1fr;
+    }
+
+    .foto-vazia {
+        height: 220px;
     }
 
     .conteudo {
