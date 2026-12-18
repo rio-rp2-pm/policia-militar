@@ -168,7 +168,7 @@ body {
     color: var(--cinza);
 }
 
-/* GALERIA INSTITUCIONAL */
+/* GALERIA */
 
 .gallery {
     display: grid;
@@ -204,10 +204,15 @@ body {
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
     padding: 25px;
     background: var(--card);
     border: 1px solid var(--borda);
     border-radius: 8px;
+    text-decoration: none;
+    color: var(--branco);
     transition: 0.3s;
 }
 
@@ -216,15 +221,12 @@ body {
     transform: translateY(-4px);
 }
 
-.card h3 {
-    margin-top: 0;
+.card b {
     color: var(--azul-claro);
 }
 
-.card a {
-    color: var(--azul-claro);
-    text-decoration: none;
-    font-weight: bold;
+.card span {
+    color: var(--cinza);
 }
 
 /* PÁGINAS INTERNAS */
@@ -311,34 +313,40 @@ tr:hover td {
     background: rgba(54, 162, 235, 0.08);
 }
 
-/* PAGINAÇÃO */
+/* NAVEGAÇÃO ENTRE PÁGINAS */
 
 .pagination {
     display: flex;
     justify-content: center;
+    align-items: center;
     flex-wrap: wrap;
-    gap: 10px;
-    margin: 35px 0;
+    gap: 12px;
+    margin: 40px auto;
+    padding: 0 6%;
 }
 
 .pagination a {
-    width: 40px;
-    height: 40px;
-    display: flex;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
+    min-height: 42px;
+    padding: 10px 20px;
+    background: var(--card);
     border: 1px solid var(--borda);
-    border-radius: 5px;
-    color: var(--cinza);
+    border-radius: 6px;
+    color: var(--branco);
     text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
     transition: 0.3s;
 }
 
 .pagination a:hover,
 .pagination a.active {
     background: var(--azul);
-    color: white;
     border-color: var(--azul-claro);
+    color: white;
+    transform: translateY(-3px);
 }
 
 /* RODAPÉ */
@@ -350,6 +358,11 @@ footer {
     border-top: 1px solid var(--borda);
     color: var(--cinza);
     font-size: 13px;
+}
+
+footer small {
+    display: block;
+    margin-top: 5px;
 }
 
 /* RESPONSIVIDADE */
@@ -397,6 +410,15 @@ footer {
     }
 
     .menu a {
+        font-size: 12px;
+    }
+
+    .pagination {
+        gap: 8px;
+    }
+
+    .pagination a {
+        padding: 9px 12px;
         font-size: 12px;
     }
 
