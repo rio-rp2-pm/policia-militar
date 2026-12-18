@@ -1,0 +1,12 @@
+POLICIA MILITAR - PROJETO DE SITE
+
+1. Abra esta pasta no VS Code.
+2. Abra index.html no navegador para testar.
+3. Coloque suas imagens na pasta imagens com os nomes foto1.png, foto2.png e foto3.png.
+4. Para a imagem de capa, coloque uma imagem chamada capa.jpg na pasta imagens.
+5. Edite os nomes da administração em administracao.html.
+6. Edite as patentes em hierarquia.html conforme seu jogo.
+
+O site tem cinco páginas independentes e navegação numerada no rodapé.
+O manual.html inclui o conteúdo do manual enviado na conversa.
+Este projeto é uma página de roleplay, não um site oficial de órgão público.
